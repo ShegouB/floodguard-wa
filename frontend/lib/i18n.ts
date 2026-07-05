@@ -1,0 +1,61 @@
+export const translations = {
+  en: {
+    brand: "FloodGuard WA",
+    tagline: "Know before it rises",
+    langToggle: "FR",
+    zoneSelectLabel: "Check your zone",
+    zonePlaceholder: "Select a zone…",
+    loading: "Reading the water…",
+    errorLoadingZones: "Couldn't reach the zone list. Check that the backend is running.",
+    errorLoadingScore: "Couldn't get a live risk reading for this zone. Check that the backend is running.",
+    scoreLabel: "Risk score",
+    forecastLabel: "Rain expected (next 3 days)",
+    accumulatedLabel: "Rain fallen (last 14 days)",
+    elevationLabel: "Elevation",
+    distanceLabel: "Distance to water",
+    band: {
+      low: "Low",
+      moderate: "Moderate",
+      high: "High",
+      critical: "Critical",
+    },
+    action: {
+      low: "Monitor forecasts. No immediate action needed.",
+      moderate: "Rain is building. Check gutters and drains, and move important documents and electronics off the ground floor.",
+      high: "Move valuables and electronics to higher ground now. Prepare an evacuation bag and check on neighbors, especially elderly or disabled residents.",
+      critical: "Evacuate low-lying areas if instructed by local authorities. Move everything possible to higher floors. Avoid crossing flooded roads on foot or by vehicle.",
+    },
+    footerSource: "Risk classification based on Houessinon et al., 2022, Grand Nokoué flood risk study. Live rainfall from Open-Meteo.",
+  },
+  fr: {
+    brand: "FloodGuard WA",
+    tagline: "Sachez avant que ça monte",
+    langToggle: "EN",
+    zoneSelectLabel: "Vérifiez votre zone",
+    zonePlaceholder: "Sélectionnez une zone…",
+    loading: "Lecture du niveau d'eau…",
+    errorLoadingZones: "Impossible de joindre la liste des zones. Vérifiez que le serveur backend fonctionne.",
+    errorLoadingScore: "Impossible d'obtenir une évaluation en direct pour cette zone. Vérifiez que le serveur backend fonctionne.",
+    scoreLabel: "Score de risque",
+    forecastLabel: "Pluie attendue (3 prochains jours)",
+    accumulatedLabel: "Pluie tombée (14 derniers jours)",
+    elevationLabel: "Altitude",
+    distanceLabel: "Distance à l'eau",
+    band: {
+      low: "Faible",
+      moderate: "Modéré",
+      high: "Élevé",
+      critical: "Critique",
+    },
+    action: {
+      low: "Surveillez les prévisions. Aucune action immédiate nécessaire.",
+      moderate: "La pluie s'intensifie. Vérifiez les gouttières et les canalisations, et montez les documents importants et appareils électroniques à l'étage.",
+      high: "Montez dès maintenant vos objets de valeur et appareils électroniques en hauteur. Préparez un sac d'évacuation et prenez des nouvelles de vos voisins, en particulier les personnes âgées ou handicapées.",
+      critical: "Évacuez les zones basses si les autorités locales le demandent. Montez tout ce qui peut l'être à l'étage. Évitez de traverser les routes inondées à pied ou en véhicule.",
+    },
+    footerSource: "Classification des risques basée sur l'étude Houessinon et al., 2022, sur le risque d'inondation du Grand Nokoué. Pluviométrie en direct via Open-Meteo.",
+  },
+} as const;
+
+export type Locale = keyof typeof translations;
+export type Translations = typeof translations.en;

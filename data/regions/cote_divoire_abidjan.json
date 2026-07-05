@@ -1,0 +1,24 @@
+{
+  "region_id": "cote_divoire_abidjan",
+  "country": "Côte d'Ivoire",
+  "region_name": "Abidjan District",
+  "bbox": "5.05,-4.35,5.55,-3.80",
+  "bbox_note": "south,west,north,east — covers all 13 municipalities of Abidjan District including outlying Anyama, Songon, Bingerville",
+  "citation": "Danumah et al., 2016, 'Flood risk assessment and mapping in Abidjan district using multi-criteria analysis (AHP) model and geoinformation techniques', Geoenvironmental Disasters 3(1), 10.",
+  "methodology_note": "AHP/GIS multiplicative model (Risk = Hazard x Vulnerability), NOT a simple weighted sum like the Benin study. Hazard = 0.13(drainage density) + 0.08(soil type) + 0.26(slope) + 0.52(rainfall/isohyet). Vulnerability = 0.26(land use) + 0.64(population density) + 0.10(drainage system). Uses slope instead of elevation, unlike the Benin study — the two cities' underlying models are genuinely different, not just re-parameterized. 34% of the district falls in high/very-high risk overall.",
+  "zones": [
+    { "id": "abidjan-abobo", "name": "Abobo", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-yopougon", "name": "Yopougon", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-adjame", "name": "Adjamé", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-attecoube", "name": "Attécoubé", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-koumassi", "name": "Koumassi", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-port-bouet", "name": "Port-Bouët", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-marcory", "name": "Marcory", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-treichville", "name": "Treichville", "commune": "Abidjan", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "abidjan-cocody", "name": "Cocody", "commune": "Abidjan", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null, "_verification": "Study describes 'some area of Cocody' as high risk, not the whole commune — classified moderate here as a conservative simplification since we don't yet have sub-commune granularity. Worth revisiting with finer-grained data." },
+    { "id": "abidjan-plateau", "name": "Plateau", "commune": "Abidjan", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null, "_verification": "Appears in the study's high-HAZARD list but not the final high-RISK list (lower vulnerability likely offsets it) — classified moderate." },
+    { "id": "abidjan-bingerville", "name": "Bingerville", "commune": "Abidjan", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null, "_verification": "Same reasoning as Plateau — high hazard, moderate final risk per the study." },
+    { "id": "abidjan-anyama", "name": "Anyama", "commune": "Abidjan", "risk_band": "low", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null, "_verification": "Not flagged high-hazard or high-vulnerability in the study — classified low, but this is a lower-confidence inference (the study doesn't explicitly rank it Low the way the Benin study explicitly names Low zones)." },
+    { "id": "abidjan-songon", "name": "Songon", "commune": "Abidjan", "risk_band": "low", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null, "_verification": "Same caveat as Anyama — inferred Low by absence from high-risk lists, not an explicit Low classification in the source study." }
+  ]
+}

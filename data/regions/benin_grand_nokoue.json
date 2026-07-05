@@ -1,0 +1,28 @@
+{
+  "region_id": "benin_grand_nokoue",
+  "country": "Benin",
+  "region_name": "Grand Nokoué (Cotonou, Abomey-Calavi, Sèmè-Podji)",
+  "bbox": "6.25,2.25,6.70,2.70",
+  "bbox_note": "south,west,north,east — covers Cotonou, Abomey-Calavi, Sèmè-Podji, with margin for Kpanroun to the north",
+  "citation": "Houessinon et al., 2022, 'Cartographie du risque d'inondation dans l'agglomération urbaine du Grand Nokoué au Bénin', Rev. Ivoir. Sci. Technol. 39, 216-233.",
+  "methodology_note": "AHP/GIS multi-criteria model. Hazard weights: rainfall ~36%, distance to water 21%, slope 14%, soil 12%, land use 8%, hydrogeology 5%, altitude 4%. Risk bands (High/Moderate/Low) below are the study's real published classification per arrondissement.",
+  "zones": [
+    { "id": "cotonou-1", "name": "1er Arrondissement", "commune": "Cotonou", "risk_band": "high", "lat": 6.3679365, "lon": 2.4776425, "elevation_m": 5.0, "distance_to_water_m": null },
+    { "id": "cotonou-4", "name": "4e Arrondissement", "commune": "Cotonou", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-6", "name": "6e Arrondissement", "commune": "Cotonou", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-9", "name": "9e Arrondissement", "commune": "Cotonou", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-12", "name": "12e Arrondissement", "commune": "Cotonou", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-13", "name": "13e Arrondissement", "commune": "Cotonou", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "godomey", "name": "Godomey", "commune": "Abomey-Calavi", "risk_band": "high", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "calavi", "name": "Calavi", "commune": "Abomey-Calavi", "risk_band": "high", "lat": 6.4485, "lon": 2.3557, "elevation_m": null, "distance_to_water_m": null, "_verification": "lat/lon manually verified against multiple independent sources 2026-07 — Overpass had matched the whole Abomey-Calavi commune boundary instead of the town point" },
+    { "id": "cotonou-2", "name": "2e Arrondissement", "commune": "Cotonou", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-3", "name": "3e Arrondissement", "commune": "Cotonou", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-7", "name": "7e Arrondissement", "commune": "Cotonou", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-8", "name": "8e Arrondissement", "commune": "Cotonou", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-10", "name": "10e Arrondissement", "commune": "Cotonou", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "cotonou-11", "name": "11e Arrondissement", "commune": "Cotonou", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "agblangandan", "name": "Agblangandan", "commune": "Sèmè-Podji", "risk_band": "moderate", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "djregbe", "name": "Djrégbé", "commune": "Sèmè-Podji", "risk_band": "low", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null },
+    { "id": "kpanroun", "name": "Kpanroun", "commune": "Abomey-Calavi", "risk_band": "low", "lat": null, "lon": null, "elevation_m": null, "distance_to_water_m": null }
+  ]
+}

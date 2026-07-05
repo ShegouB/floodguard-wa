@@ -1,0 +1,146 @@
+{
+  "region_id": "cote_divoire_abidjan",
+  "country": "Côte d'Ivoire",
+  "region_name": "Abidjan District",
+  "bbox": "5.05,-4.35,5.55,-3.80",
+  "bbox_note": "south,west,north,east — covers all 13 municipalities of Abidjan District including outlying Anyama, Songon, Bingerville",
+  "citation": "Danumah et al., 2016, 'Flood risk assessment and mapping in Abidjan district using multi-criteria analysis (AHP) model and geoinformation techniques', Geoenvironmental Disasters 3(1), 10.",
+  "methodology_note": "AHP/GIS multiplicative model (Risk = Hazard x Vulnerability), NOT a simple weighted sum like the Benin study. Hazard = 0.13(drainage density) + 0.08(soil type) + 0.26(slope) + 0.52(rainfall/isohyet). Vulnerability = 0.26(land use) + 0.64(population density) + 0.10(drainage system). Uses slope instead of elevation, unlike the Benin study — the two cities' underlying models are genuinely different, not just re-parameterized. 34% of the district falls in high/very-high risk overall.",
+  "zones": [
+    {
+      "id": "abidjan-abobo",
+      "name": "Abobo",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.4308098,
+      "lon": -4.0622866,
+      "elevation_m": 114.0,
+      "distance_to_water_m": 737.3
+    },
+    {
+      "id": "abidjan-yopougon",
+      "name": "Yopougon",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.3177149,
+      "lon": -4.0768647,
+      "elevation_m": 23.0,
+      "distance_to_water_m": 622.5
+    },
+    {
+      "id": "abidjan-adjame",
+      "name": "Adjamé",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.3688265,
+      "lon": -4.0196567,
+      "elevation_m": 47.0,
+      "distance_to_water_m": 564.7
+    },
+    {
+      "id": "abidjan-attecoube",
+      "name": "Attécoubé",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.3654557,
+      "lon": -4.0527012,
+      "elevation_m": 71.0,
+      "distance_to_water_m": 318.7
+    },
+    {
+      "id": "abidjan-koumassi",
+      "name": "Koumassi",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.2979881,
+      "lon": -3.9360352,
+      "elevation_m": 0.0,
+      "distance_to_water_m": 126.3
+    },
+    {
+      "id": "abidjan-port-bouet",
+      "name": "Port-Bouët",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.2673434,
+      "lon": -3.9214427,
+      "elevation_m": 3.0,
+      "distance_to_water_m": 1963.3
+    },
+    {
+      "id": "abidjan-marcory",
+      "name": "Marcory",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.294422,
+      "lon": -3.9786341,
+      "elevation_m": 6.0,
+      "distance_to_water_m": 915.0
+    },
+    {
+      "id": "abidjan-treichville",
+      "name": "Treichville",
+      "commune": "Abidjan",
+      "risk_band": "high",
+      "lat": 5.2936853,
+      "lon": -4.0126339,
+      "elevation_m": 0.0,
+      "distance_to_water_m": 1213.6
+    },
+    {
+      "id": "abidjan-cocody",
+      "name": "Cocody",
+      "commune": "Abidjan",
+      "risk_band": "moderate",
+      "lat": 5.3822553,
+      "lon": -3.9650296,
+      "elevation_m": 75.0,
+      "distance_to_water_m": 308.6,
+      "_verification": "Study describes 'some area of Cocody' as high risk, not the whole commune — classified moderate here as a conservative simplification since we don't yet have sub-commune granularity. Worth revisiting with finer-grained data."
+    },
+    {
+      "id": "abidjan-plateau",
+      "name": "Plateau",
+      "commune": "Abidjan",
+      "risk_band": "moderate",
+      "lat": 5.3266016,
+      "lon": -4.0191288,
+      "elevation_m": 21.0,
+      "distance_to_water_m": 565.7,
+      "_verification": "Appears in the study's high-HAZARD list but not the final high-RISK list (lower vulnerability likely offsets it) — classified moderate."
+    },
+    {
+      "id": "abidjan-bingerville",
+      "name": "Bingerville",
+      "commune": "Abidjan",
+      "risk_band": "moderate",
+      "lat": 5.3484039,
+      "lon": -3.8255105,
+      "elevation_m": 80.0,
+      "distance_to_water_m": 2456.4,
+      "_verification": "Same reasoning as Plateau — high hazard, moderate final risk per the study."
+    },
+    {
+      "id": "abidjan-anyama",
+      "name": "Anyama",
+      "commune": "Abidjan",
+      "risk_band": "low",
+      "lat": 5.5054936,
+      "lon": -4.0434384,
+      "elevation_m": 79.0,
+      "distance_to_water_m": 470.5,
+      "_verification": "Not flagged high-hazard or high-vulnerability in the study — classified low, but this is a lower-confidence inference (the study doesn't explicitly rank it Low the way the Benin study explicitly names Low zones)."
+    },
+    {
+      "id": "abidjan-songon",
+      "name": "Songon",
+      "commune": "Abidjan",
+      "risk_band": "low",
+      "lat": 5.3352181,
+      "lon": -4.2029057,
+      "elevation_m": 40.0,
+      "distance_to_water_m": 794.1,
+      "_verification": "Same caveat as Anyama — inferred Low by absence from high-risk lists, not an explicit Low classification in the source study."
+    }
+  ]
+}

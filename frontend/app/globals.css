@@ -1,0 +1,51 @@
+:root {
+  --ink: #101b22;
+  --ink-2: #17242c;
+  --ink-3: #1f2f38;
+  --lagoon: #1e7a72;
+  --lagoon-bright: #2ea79c;
+  --rain: #7c93a0;
+  --laterite: #c1502e;
+  --mist: #c9d6d9;
+  --mist-dim: #8fa3a9;
+
+  --risk-low: #3e8f6b;
+  --risk-moderate: #e3a73e;
+  --risk-high: #d9722f;
+  --risk-critical: #b23a2e;
+
+  --font-display: var(--font-spectral), Georgia, serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--ink);
+  color: var(--mist);
+  font-family: var(--font-body);
+}
+
+body {
+  background-image: radial-gradient(1100px 480px at 12% -8%, #17323a 0%, transparent 60%);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--lagoon);
+  color: var(--ink);
+}
